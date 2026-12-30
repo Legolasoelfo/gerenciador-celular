@@ -1,0 +1,11 @@
+# Gerados pela compilação
+target/
+node_modules/
+dist/
+backend/src/main/resources/static/
+
+# Configurações locais e segredos
+.env
+.idea/
+.vscode/
+*.log

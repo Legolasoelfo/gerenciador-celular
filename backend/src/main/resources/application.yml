@@ -1,0 +1,20 @@
+server:
+  # Só aceita conexões deste computador: a API controla o celular e não deve ficar exposta na rede.
+  address: 127.0.0.1
+  port: ${PORTA:8090}
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 2GB
+      max-request-size: 2GB
+
+celular:
+  # automatico: usa o adb se estiver instalado; senão, demonstração. Também aceita: adb, demonstracao.
+  modo: ${CELULAR_MODO:automatico}
+  adb: ${ADB_CAMINHO:adb}
+  dados: ${CELULAR_DADOS:${user.home}/GerenciadorCelular}
+  backup:
+    intervalo: 60s
+    pastas:
+      - /sdcard/DCIM/Camera
