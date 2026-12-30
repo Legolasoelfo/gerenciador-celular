@@ -5,7 +5,8 @@ cd "$(dirname "$0")"
 
 PORTA="${PORTA:-8090}"
 export PORTA
-ENDERECO="http://localhost:$PORTA"
+# "localhost" também pode levar ao endereço IPv6 ::1, onde outro programa poderia atender.
+ENDERECO="http://127.0.0.1:$PORTA"
 PROGRAMA="backend/target/gerenciador-celular.jar"
 
 exigir() {

@@ -23,7 +23,7 @@ Requisitos: Linux, Java 17 ou mais novo, Maven e Node.js 22.
 ./iniciar.sh
 ```
 
-O script compila o que faltar, inicia o programa e abre <http://localhost:8090>.
+O script compila o que faltar, inicia o programa e abre <http://127.0.0.1:8090>.
 
 ### Conectar um celular de verdade
 
